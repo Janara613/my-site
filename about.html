@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于我 · 学习经历｜宋会佳</title>
+<meta name="description" content="宋会佳的学习经历：2026 年 9 月入学昆明理工大学通信工程专业，从 C 语言实验到 Python 课程的三段记录，以及下一步学习计划。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">SH</span>
+      <span class="brand-text">
+        <strong>宋会佳</strong>
+        <em>通信工程 · 昆明理工大学</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html" class="is-active" aria-current="page">关于我</a>
+      <a href="projects.html">作品</a>
+      <a href="contact.html">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-intro">
+    <div class="wrap">
+      <p class="eyebrow">个人介绍与学习经历</p>
+      <h1>关于我</h1>
+      <p class="lead">
+        一个学期不算长，但足够发生几件让自己记住的事。下面按时间顺序写了三件，
+        每件都附上我当时的做法、卡住的地方和最后想明白了什么。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 经历时间线 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div>
+          <h2>三段学习经历</h2>
+          <p>按时间排列，都是这半年里真实发生的课内经历。</p>
+        </div>
+      </div>
+
+      <div class="tl">
+        <article class="tl-item">
+          <div class="tl-when">2026 年 9 月 · 入学第一个月</div>
+          <h3>从“上课听不懂”开始</h3>
+          <p>
+            开学第一周，我连课程表上的《程序设计基础》要装什么软件都不清楚。第一次上机，我的程序因为少了一个分号，
+            编译器一口气报了六条错，我盯着屏幕看了半小时，以为是逻辑写错了。后来同学指出来，我才知道那些报错
+            其实是同一处错误连锁产生的。
+          </p>
+          <p>
+            那个月我做的事很笨：把老师上课演示的代码抄一遍，再关掉课件自己默写一遍，写不出来就翻回去看是哪里断片了。
+            收获是——报错信息要一条一条看，第一条往往才是真的。下一步我给自己定的目标是：每写完一段代码，
+            先自己读一遍再按编译键。
+          </p>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-when">2026 年 11—12 月 · C 语言实验三</div>
+          <h3>第一次把指针、字符串和文件弄明白</h3>
+          <p>
+            这次实验有五道题，我印象最深的是字符串加密和文件读写。加密那题的思路是把字符按位偏移，
+            我用一个函数把加密过程包起来，主函数只负责读入和输出；调试时输出的 <code>Glmre Xmernmr 2010</code>
+            和预期对上了，我才算真的理解了“字符其实就是数字”。
+          </p>
+          <p>
+            卡我最久的是文件那道题：程序跑完一切正常，可重新打开文件却是空的。查了很久才发现是我没调用
+            <code>fclose</code>，数据还留在缓冲区里没写进去。另一处是判断字符串结束，我把 <code>'\0'</code>
+            和换行符混了，循环多跑了一位。处理办法很土但有效——把每个字符的 ASCII 码逐个打印出来对比，
+            错误立刻现形。
+          </p>
+          <p>
+            收获有三个：指针要盯着地址想，字符串一定以 <code>'\0'</code> 结束，写完文件必须关掉。
+            下一步我打算把这套调试方法用到 Python 上：出错先把中间变量打印出来，而不是猜。
+          </p>
+        </article>
+
+        <article class="tl-item">
+          <div class="tl-when">2026 年 12 月 · Python 课程与这个网站</div>
+          <h3>用 Python 写小工具，再把结果搬到网页上</h3>
+          <p>
+            这学期后半段开始上 Python。和 C 相比，我最直观的感受是“同样的事少写很多行”：不用声明类型，
+            列表和字典自带一堆现成的方法。我用它写了三个小脚本——成绩等级判定、频率换算波长、英文词频统计，
+            每一次都故意换几组边界数据再跑一遍。
+          </p>
+          <p>
+            这个网站是课程的期末作业。四个页面从定结构、写样式到在手机上检查，我改了三轮：第一轮只是把内容堆上去，
+            第二轮统一了字号和间距，第三轮把页面宽度调到 375 像素，逐页确认导航能点、图片不变形、没有横向滚动条。
+          </p>
+          <p>
+            收获是：做界面和写代码一样，都要“先看结果再改”。下一步我想学的是把数据用图表画出来，
+            以及把重复的操作写成一个脚本，而不是每天手动做一遍。
+          </p>
+        </article>
+      </div>
+
+      <figure class="shot" style="margin-top:38px; background:#fff; max-width:620px">
+        <svg viewBox="0 0 430 132" style="width:100%; height:auto; display:block" role="img" aria-label="示意图：字符数组 Hello 在内存中依次排列，最后一位是结束标志反斜杠零，指针指向第一个字符">
+          <g font-family="ui-monospace, Consolas, monospace" font-size="15">
+            <text x="22" y="24" fill="#b05f2e">char *p = "Hello"</text>
+            <g fill="#123a4d">
+              <rect x="22" y="40" width="46" height="46" rx="4" fill="#f2efe7" stroke="#d8d2c6"/>
+              <text x="45" y="69" text-anchor="middle">H</text>
+              <rect x="70" y="40" width="46" height="46" rx="4" fill="#f2efe7" stroke="#d8d2c6"/>
+              <text x="93" y="69" text-anchor="middle">e</text>
+              <rect x="118" y="40" width="46" height="46" rx="4" fill="#f2efe7" stroke="#d8d2c6"/>
+              <text x="141" y="69" text-anchor="middle">l</text>
+              <rect x="166" y="40" width="46" height="46" rx="4" fill="#f2efe7" stroke="#d8d2c6"/>
+              <text x="189" y="69" text-anchor="middle">l</text>
+              <rect x="214" y="40" width="46" height="46" rx="4" fill="#f2efe7" stroke="#d8d2c6"/>
+              <text x="237" y="69" text-anchor="middle">o</text>
+              <rect x="262" y="40" width="46" height="46" rx="4" fill="#f0e3d5" stroke="#b05f2e" stroke-dasharray="4 3"/>
+              <text x="285" y="69" text-anchor="middle" fill="#b05f2e">\0</text>
+            </g>
+            <path d="M45 96 v14" stroke="#1c5a6b" stroke-width="1.5" marker-end="url(#a)"/>
+            <text x="112" y="108" fill="#6b7280" font-size="13">p 指向首字符，往后读，遇到 \0 就停</text>
+            <text x="330" y="69" fill="#6b7280" font-size="13">结束标志</text>
+          </g>
+          <defs>
+            <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L10 5 L0 10 z" fill="#1c5a6b"/>
+            </marker>
+          </defs>
+        </svg>
+        <figcaption class="cap">我当时在纸上画的草图，后来做成了这张示意图：字符串为什么一定要以 <code>\0</code> 结束。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 收获与不足 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div>
+          <h2>学到了什么，还差什么</h2>
+          <p>只写诚实的那部分：会用和只是“见过”，差别很大。</p>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <span class="tag tag-accent">已经有把握</span>
+          <h3>能自己做完的</h3>
+          <ul>
+            <li>看懂 C 语言的指针声明、字符数组与文件读写的基本套路</li>
+            <li>用 Python 写分支、循环、函数，处理列表和字典这类组合数据</li>
+            <li>程序跑不对时，先打印中间结果，再定位是哪一步开始偏</li>
+            <li>用 HTML 与 CSS 手写一个多页面、能在手机上看的网站</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="tag">还要补的</span>
+          <h3>现在明显不足的</h3>
+          <ul>
+            <li>算法和数据结构的训练几乎为零，复杂一点的题就没思路</li>
+            <li>Python 只用到基础语法，类、异常处理、文件批量处理还不熟</li>
+            <li>英文技术文档读得慢，常常要开着翻译看</li>
+            <li>专业核心课还没开，对通信系统的理解仍然很浅</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 下一步计划 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div>
+          <h2>下一步的学习计划</h2>
+          <p>目标是具体、可检查的，不是“努力学”这种话。</p>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h4>寒假把 Python 的基础过一遍</h4>
+          <p>重点补文件处理、异常处理和常用标准库（<code>os</code>、<code>csv</code>、<code>json</code>），每天写一个小脚本，假期结束前攒够 15 个。</p>
+        </li>
+        <li>
+          <h4>每周固定做几道算法题</h4>
+          <p>从最简单的循环和列表题开始，先把“读完题能写出思路”练出来，不求快，求不抄答案。</p>
+        </li>
+        <li>
+          <h4>下学期跟着课程把专业基础打牢</h4>
+          <p>电路、信号相关的课提前预习一遍目录，把不懂的词记下来，上课专门听那一部分。</p>
+        </li>
+        <li>
+          <h4>把英语变成日常</h4>
+          <p>每天 20 分钟英文技术内容，优先读 Python 官方文档和报错信息，不做题、不背单词表。</p>
+        </li>
+      </ol>
+
+      <div class="note">
+        <strong>一点说明：</strong>上面这些计划是这学期结束时定的，节奏按大一的时间安排来，不追求一次做完。
+        如果进度有变化，我会在作品页或者下一版页面里更新。
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 生活一面 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div>
+          <h2>离开屏幕的时候</h2>
+          <p>学习之外的一点补充，让这份介绍不至于只有课程。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <p>
+          我喜欢出去玩。不一定去景点，有时候只是坐公交到从没下过的一站，走两小时再回学校。手机相册里最多的不是人像，
+          是路牌、天空和长得奇怪的楼。
+        </p>
+        <p>
+          下一个目的地是<strong>香港</strong>：维港的夜景、天星小轮、叮叮车，还有旺角的鸡蛋仔。为了这趟出门，
+          我在做两件功课——看地图、算预算。前者为了不迷路，后者为了还能回来。
+        </p>
+        <p>
+          听歌是我写代码时的固定背景，一般是不吵的纯音乐。它不影响我思考，但能让机房那几个小时过得快一点。
+        </p>
+
+        <p style="margin-top:26px"><strong>顺带交代一下我的一天大致怎么过</strong>（粗略估计，不是精确统计，加起来是 24 小时）：</p>
+        <div class="week">
+          <div class="bar"><span class="name">睡眠</span><span class="track"><i style="width:94%"></i></span><span class="num">7.5 h</span></div>
+          <div class="bar"><span class="name">上课与实验</span><span class="track"><i style="width:63%"></i></span><span class="num">5 h</span></div>
+          <div class="bar"><span class="name">自习与写代码</span><span class="track"><i style="width:38%"></i></span><span class="num">3 h</span></div>
+          <div class="bar"><span class="name">吃饭与通勤</span><span class="track"><i style="width:38%"></i></span><span class="num">3 h</span></div>
+          <div class="bar"><span class="name">出门走走</span><span class="track"><i class="alt" style="width:19%"></i></span><span class="num">1.5 h</span></div>
+          <div class="bar"><span class="name">其他（社团、闲聊、刷手机）</span><span class="track"><i style="width:50%"></i></span><span class="num">4 h</span></div>
+        </div>
+        <p style="margin-top:24px">
+          <a class="btn btn-ghost" href="projects.html">接着看我的作品 →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <div class="fname">宋会佳</div>
+        <p>昆明理工大学 · 信息工程与自动化学院 · 通信工程专业</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+    </div>
+    <p class="foot-note">© 2026 宋会佳 · 本站为《Python 程序设计》课程期末大作业，使用 HTML 与 CSS 手写完成 · 最后更新 2026 年 12 月。</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作品 · Python 课程实验｜宋会佳</title>
+<meta name="description" content="宋会佳的作品：个人网站、Python 课程实验（成绩等级判定、频率换算波长、英文词频统计）与 C 语言实验，附实际运行结果与说明。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">SH</span>
+      <span class="brand-text">
+        <strong>宋会佳</strong>
+        <em>通信工程 · 昆明理工大学</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="about.html">关于我</a>
+      <a href="projects.html" class="is-active" aria-current="page">作品</a>
+      <a href="contact.html">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-intro">
+    <div class="wrap">
+      <p class="eyebrow">作品展示</p>
+      <h1>作品</h1>
+      <p class="lead">
+        三个作品，都是课内完成的：一个网站、一组 Python 小脚本、一次 C 语言实验。
+        每个都写清任务、方法、我做了什么，以及结果长什么样。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 作品一：个人网站 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div>
+          <h2>代表作：个人网站</h2>
+          <p>《Python 程序设计》期末大作业，四个页面，全部手写 HTML 与 CSS。</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div>
+          <div class="sub">WORKS 01 / HTML + CSS</div>
+          <h3>我的大学生活与专业成长</h3>
+          <dl class="kv">
+            <dt>任务</dt>
+            <dd>做一个能公开访问的静态网站，四个页面分别介绍本人、学习经历、作品和联系方式，页面之间可以互相跳转，手机上也必须能正常阅读。</dd>
+            <dt>方法</dt>
+            <dd>先定信息结构（每页只放一类内容），再定一套配色与字号层级，最后写一个共用样式表；四个页面共用导航与页脚，当前页用下划线标出。</dd>
+            <dt>我的贡献</dt>
+            <dd>页面结构、文字内容、配色与配色下的每一处间距由我确定并逐页调整；样式表写法在 AI 助手辅助下整理，最终效果由我在电脑和 375 像素宽度下逐项核对。</dd>
+          </dl>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-accent">成果</span>
+          <div class="result-line"><b>4</b> 个页面：首页 / 关于我 / 作品 / 联系</div>
+          <div class="result-line"><b>12</b> 条站内互链，每页都能直达其余三页</div>
+          <div class="result-line"><b>1</b> 个共用样式表，统一字号、间距与页脚</div>
+          <div class="result-line"><b>375px</b> 宽度下逐页检查，无横向滚动</div>
+          <div class="result-line"><b>3</b> 轮修改：内容 → 统一风格 → 手机适配</div>
+          <p style="margin-top:20px">
+            <a class="btn" href="index.html">回到首页看效果</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:26px">
+        过程记录：第一版把内容直接堆在一起，四页的字号和间距各不相同；第二版抽出 <code>style.css</code>，
+        统一了标题层级（32 / 24 / 18 / 16 像素）和段落间距；第三版把浏览器窗口拖到 375 像素宽，
+        修掉了图片溢出和导航挤压的问题。
+      </div>
+
+      <div class="sec-head" style="margin-top:46px">
+        <div class="sec-num">对照</div>
+        <div>
+          <h3>改之前与改之后</h3>
+          <p>两处都是我自己改的，改之前与改之后各截一张，宽度 1000 像素。每组的左右两边只差下面提到的那几行 CSS，别的都一样。</p>
+        </div>
+      </div>
+
+      <div class="compare">
+        <figure>
+          <img src="compare-photo.png" alt="首屏照片卡片前后对照：改之前照片卡片占满右侧整栏，约占页面宽度的四成；改之后卡片宽度限制在 300 像素，居中放在右栏内" width="1600" height="525" loading="lazy">
+          <figcaption class="cap"><b>一、照片卡片</b>　改之前：卡片跟着栅格走，把整条右栏都撑满，第一眼看到的几乎是一块空照片位，文字栏被挤窄。改之后：给 <code>.photo-card</code> 加上 <code>max-width: 300px</code> 并居中，把栅格比例从 1.08 : 0.92 调成 1.18 : 0.82，照片退成配角，文字回到主位；900 和 380 两个断点下分别是 260 像素和 220 像素。</figcaption>
+        </figure>
+        <figure>
+          <img src="compare-color.png" alt="整站底色前后对照：改之前的底色偏米黄，白色卡片显得发灰；改之后底色接近纯白，卡片与页面分层更轻" width="1600" height="438" loading="lazy">
+          <figcaption class="cap"><b>二、整站配色</b>　改之前：纸色偏米黄 <code>#f7f5f0</code>，白卡片压在上面像蒙了一层灰；分隔线 <code>#e3ded3</code> 偏黄，圆角 8 像素，阴影还是两层。改之后：纸色提到近白 <code>#fbfbf9</code>，分隔线换成暖灰 <code>#e9e7e2</code>，强调色压到 <code>#a5602f</code>、浅底 <code>#f6efe7</code>，圆角统一 10 像素、阴影只留一层，鼠标移上去只变描边不再整体上浮。改的都是 <code>:root</code> 里的变量，四页同时生效——这也是把样式抽成一份 <code>style.css</code> 的好处。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 作品二：Python 课程实验 ===== -->
+  <section class="sec" id="exp">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div>
+          <h2>作品二：Python 课程实验</h2>
+          <p>三个小脚本，每项都写清任务、关键代码与实际运行结果；源码随提交包放在 experiments 文件夹，可复核。</p>
+        </div>
+      </div>
+
+      <!-- 实验一 -->
+      <article class="exp">
+        <div class="exp-head">
+          <span class="tag tag-accent">实验二</span>
+          <h3>分支与循环 · 成绩等级判定</h3>
+        </div>
+        <p><strong>任务：</strong>输入 0—100 的分数，按 85 / 75 / 60 三条线判定“优秀 / 良好 / 及格 / 不及格”，并且要挡住非法分数。</p>
+
+        <div class="exp-body">
+          <div>
+            <p class="code-label">关键代码</p>
+            <pre class="code"><code>def grade(score):
+    if score &lt; 0 or score &gt; 100:
+        return "分数无效"
+    if score &gt;= 85:
+        return "优秀"
+    elif score &gt;= 75:
+        return "良好"
+    elif score &gt;= 60:
+        return "及格"
+    else:
+        return "不及格"</code></pre>
+          </div>
+          <figure class="shot">
+            <img src="run-exp2.png" alt="成绩等级判定程序的运行结果：59 分不及格、60 分及格、74 分及格、75 分良好、84 分良好、85 分优秀、100 分优秀、101 分分数无效" width="402" height="412" loading="lazy">
+            <figcaption class="cap">在本人电脑上运行 <code>python exp2_branch_loop.py</code> 的实际输出。</figcaption>
+          </figure>
+        </div>
+
+        <p style="margin-top:18px">
+          <strong>结果解释：</strong>一共跑了 8 个分数，故意把 60、75、85 三个边界都放进去。因为判断写的是 <code>&gt;=</code>，
+          60 分被分到“及格”、75 分被分到“良好”、85 分被分到“优秀”，正好踩线不走空；59 和 74 落到下一档的 <code>else</code>；
+          101 在第一个 <code>if</code> 就被拦下，返回“分数无效”——如果没有这道判断，101 会顺着后面的条件被判成“优秀”，这就是我当初加它的原因。
+        </p>
+      </article>
+
+      <!-- 实验二 -->
+      <article class="exp">
+        <div class="exp-head">
+          <span class="tag tag-accent">实验三</span>
+          <h3>函数与代码复用 · 频率换算波长</h3>
+        </div>
+        <p><strong>任务：</strong>写一个函数做“频率（MHz）→ 波长（米）”的换算，然后只改参数、调用四次，覆盖调频广播、GSM、Wi-Fi 和 5G 常用频段。</p>
+
+        <div class="exp-body">
+          <div>
+            <p class="code-label">关键代码</p>
+            <pre class="code"><code>def wavelength(freq_mhz):
+    """输入频率（MHz），返回波长（米）。c 取 300 Mm/s。"""
+    return 300.0 / freq_mhz
+
+for f in (100, 900, 2400, 5800):
+    print(f"{f:&gt;6} MHz   --&gt;   波长 {wavelength(f):.4f} m")</code></pre>
+          </div>
+          <figure class="shot">
+            <img src="run-exp3.png" alt="频率换算波长程序的运行结果：100 MHz 对应 3.0000 米，900 MHz 对应 0.3333 米，2400 MHz 对应 0.1250 米，5800 MHz 对应 0.0517 米" width="444" height="276" loading="lazy">
+            <figcaption class="cap">同一条公式、四次不同参数的调用结果。</figcaption>
+          </figure>
+        </div>
+
+        <p style="margin-top:18px">
+          <strong>结果解释：</strong>函数体只有一行 <code>300.0 / freq_mhz</code>，四次调用只换了参数：100 MHz 得到 3 米，
+          正落在调频广播的波段；2400 MHz 是 Wi-Fi 常用频段，波长只有 0.125 米（12.5 厘米），所以路由器天线可以做得那么小；
+          5800 MHz 波长约 5 厘米。频率越高、波长越短，这个规律在图上看得最清楚——这就是函数比复制四段代码好的地方：改一次，四处都变。
+        </p>
+      </article>
+
+      <div class="tool">
+        <h4>课后给自己加的一个小工具：频率 → 波长</h4>
+        <p class="hint">实验三那个函数被我搬到了网页上。拖动滑块，或者点下面四个常用频段，波长会跟着变；公式还是 λ = 300 / f（MHz），c 取 300 Mm/s 的课上近似值。</p>
+        <div class="row">
+          <label for="freq">频率 f</label>
+          <input id="freq" type="range" min="50" max="6000" step="10" value="2400">
+          <span class="val"><output id="freqv" for="freq">2400</output> MHz</span>
+        </div>
+        <div class="out">对应波长 λ ≈ <b id="wl">0.1250</b> 米（<span id="wlcm">12.5</span> 厘米）</div>
+        <div class="presets">
+          <button type="button" data-f="100">调频广播 100 MHz</button>
+          <button type="button" data-f="900">GSM 900 MHz</button>
+          <button type="button" data-f="2400">Wi-Fi 2400 MHz</button>
+          <button type="button" data-f="5800">5G 5800 MHz</button>
+        </div>
+      </div>
+
+      <!-- 实验三 -->
+      <article class="exp">
+        <div class="exp-head">
+          <span class="tag tag-accent">实验四</span>
+          <h3>组合数据类型 · 英文词频统计</h3>
+        </div>
+        <p><strong>任务：</strong>给一段英文，统计每个单词出现的次数，按次数从多到少输出前 5 名，并给出总词数与不同单词数。</p>
+
+        <div class="exp-body">
+          <div>
+            <p class="code-label">关键代码</p>
+            <pre class="code"><code>words = TEXT.lower().replace(".", " ").split()
+counter = Counter(words)
+
+for word, times in counter.most_common(5):
+    print(f"  {word:&lt;8}{times:&gt;3}")
+
+print("总词数：", len(words))
+print("不同单词数：", len(counter))</code></pre>
+          </div>
+          <figure class="shot">
+            <img src="run-exp4.png" alt="词频统计程序的运行结果：signal 出现 5 次、a 出现 4 次、system 和 we、and 各出现 2 次，总词数 31，不同单词数 21" width="390" height="446" loading="lazy">
+            <figcaption class="cap">统计结果：前 5 名 + 两组汇总数字。</figcaption>
+          </figure>
+        </div>
+
+        <p style="margin-top:18px">
+          <strong>结果解释：</strong>先用 <code>lower()</code> 统一大小写、把句号和逗号换成空格，再 <code>split()</code> 切词，否则 “Signal” 和 “signal”
+          会被算成两个词。<code>Counter</code> 统计出来的是一个字典，<code>most_common(5)</code> 负责按次数排序。
+          结果里 signal 出现 5 次最多，因为原文是围绕信号写的；总词数 31、不同单词 21，说明有 10 次是重复出现的词——
+          这两个数字对得上，才能说明统计没有漏项。
+        </p>
+      </article>
+
+      <div class="note" style="margin-top:14px">
+        三份源码分别是 <code>exp2_branch_loop.py</code>、<code>exp3_function.py</code>、<code>exp4_data_types.py</code>，
+        随提交包放在 <code>experiments</code> 文件夹，可直接运行复核。运行环境：Windows 11 + Python 3.13。
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 作品三：C 语言实验 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div>
+          <h2>作品三：C 语言实验 · 指针、字符串与文件</h2>
+          <p>课内实验，五道题，是这学期让我进步最大的一次作业。</p>
+        </div>
+      </div>
+
+      <div class="grid g-2">
+        <div class="card">
+          <span class="tag tag-accent">任务</span>
+          <h3>五道题的训练点</h3>
+          <p>
+            指针与变量的地址、字符串加密与逆序、字符统计、二维数组与指针的关系、把结果写到文件并再次读取。
+            要求每个程序都能独立编译运行，输出与题目给出的样例一致。
+          </p>
+          <p>
+            我印象最深的是加密那题：把字符按位偏移后输出，看起来像乱码，但把每个字符的 ASCII 码打印出来，
+            就能看出规律。
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag">成果</span>
+          <h3>跑出来的结果</h3>
+          <div class="result-line"><b>-9</b> 指针运算题输出，与样例一致</div>
+          <div class="result-line"><b>Glmre Xmernmr 2010</b> 字符串按位加密后的结果</div>
+          <div class="result-line"><b>aabbccde</b> 字符串处理题的输出</div>
+          <div class="result-line"><b>2/4/3/5</b> 指针与数组那道题的四个值</div>
+          <div class="result-line"><b>5/5</b> 题全部编译通过，输出与预期逐项比对无误</div>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:26px">
+        这次实验最大的收获不是五道题本身，而是两个习惯：写完文件一定 <code>fclose</code>；
+        字符串处理先确认结尾的 <code>'\0'</code>。这两点是怎么发现、怎么改的，写在<a href="about.html">「关于我」的学习经历</a>里。
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 工具与素材说明 ===== -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div>
+          <h2>工具与素材说明</h2>
+          <p>按要求如实写清楚哪些是我做的、哪些借助了工具。</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <dl class="kv">
+          <dt>运行结果</dt>
+          <dd>三张终端结果图都是我先在自己电脑上运行脚本、再把真实输出渲染成图片，不是示意或手写。</dd>
+          <dt>网页制作</dt>
+          <dd>信息结构、文字内容、配色方案由我确定；CSS 的部分写法在 AI 助手（豆包）辅助下整理，我逐页核对并修改了字号、间距与 375 像素宽度下的显示。</dd>
+          <dt>图片素材</dt>
+          <dd>本人照片为本人提供；香港一张为插画示意，不是实拍；其余截图由本人在运行程序时生成。</dd>
+          <dt>隐私</dt>
+          <dd>站内只出现姓名、专业、年级与所在城市，不放学号、住址、证件照片与未获同意的他人面孔。</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <div class="fname">宋会佳</div>
+        <p>昆明理工大学 · 信息工程与自动化学院 · 通信工程专业</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+    </div>
+    <p class="foot-note">© 2026 宋会佳 · 本站为《Python 程序设计》课程期末大作业，使用 HTML 与 CSS 手写完成 · 最后更新 2026 年 12 月。</p>
+  </div>
+</footer>
+
+<script src="wave.js" defer></script>
+</body>
+</html>

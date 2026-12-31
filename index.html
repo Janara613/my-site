@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宋会佳 · 个人网站｜昆明理工大学 通信工程</title>
+<meta name="description" content="宋会佳的个人网站：昆明理工大学通信工程专业 2026 级本科生，记录学习经历、Python 课程实验作品与下一步学习计划。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="宋会佳 · 昆明理工大学通信工程 2026 级">
+<meta property="og:description" content="《Python 程序设计》期末大作业：我的大学生活与专业成长，四个页面，手写 HTML 与 CSS。">
+<meta name="theme-color" content="#123a4d">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">SH</span>
+      <span class="brand-text">
+        <strong>宋会佳</strong>
+        <em>通信工程 · 昆明理工大学</em>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="index.html" class="is-active" aria-current="page">首页</a>
+      <a href="about.html">关于我</a>
+      <a href="projects.html">作品</a>
+      <a href="contact.html">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===== 首页 · 开场 ===== -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">昆明理工大学 · 信息工程与自动化学院</p>
+        <h1>
+          <span class="roman">Song Huijia</span>
+          宋会佳
+        </h1>
+        <p class="role">通信工程专业 · 2026 级本科生</p>
+        <p class="lead">
+          我是通信工程专业的一名大一学生。这一学期，我的日常基本是上课、在机房调程序、周末想办法出去走走。
+          我不算学得快的那种人，但比较坐得住——把看不懂的东西一件件弄明白，是我现在最有成就感的事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="projects.html">看看我的作品</a>
+          <a class="btn btn-ghost" href="about.html">我的学习经历</a>
+        </div>
+
+        <svg class="wave" width="240" height="36" viewBox="0 0 240 36" fill="none" aria-hidden="true">
+          <path d="M2 18 q11 -15 22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0 t22 0"
+                stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="238" cy="18" r="2.6" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <figure class="photo-card">
+        <!-- 照片 4:5，用到的是 me.jpg；换照片时保持同名同比例即可，不需要改代码 -->
+        <img src="me.jpg" alt="宋会佳的自拍：戴着帽子和黑框眼镜特效、下巴贴着假胡子" width="420" height="525">
+        <figcaption>
+          <span>2026 · 昆明</span>
+          <span>大一第一学期</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 首页 · 自我介绍 ===== -->
+  <section class="sec" id="who">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01</div>
+        <div>
+          <h2>我是谁</h2>
+          <p>一段简单的自我介绍，完整的学习经历在「关于我」里。</p>
+        </div>
+      </div>
+
+      <div class="home-about">
+        <div>
+          <p>
+            我叫宋会佳，昆明理工大学通信工程专业 2026 级学生。选这个专业，是因为我一直想弄明白一件很日常的事：
+            手机在城里到处满格，进了山就没了信号，中间到底发生了什么。现在我知道答案里有一大半是数学和电路，
+            而这正是我接下来几年要学的东西。
+          </p>
+          <p>
+            这一学期我最大的变化，是对“错误”没那么怕了。C 语言实验里判断字符串有没有结束，我把 <code>'\0'</code>
+            和换行搞混过好几次，最后把每一行字符的 ASCII 码逐个打出来看，才发现读文件时把行尾的换行也读进去了。
+            这种自己找出原因的过程，比被告知答案更让我记得住。
+          </p>
+          <p>
+            最近在学 Python。课上的小练习我会故意换几组边界输入再跑一遍，看看程序会不会在想不到的地方翻车——
+            这个习惯是被 C 语言的那些报错训练出来的。
+          </p>
+        </div>
+
+        <div class="card">
+          <span class="tag tag-accent">基本信息</span>
+          <dl class="fact-list">
+            <div><dt>称呼</dt><dd>宋会佳</dd></div>
+            <div><dt>身份</dt><dd>本科生 · 2026 级 · 大一</dd></div>
+            <div><dt>专业</dt><dd>通信工程</dd></div>
+            <div><dt>学校</dt><dd>昆明理工大学 信息工程与自动化学院</dd></div>
+            <div><dt>所在地</dt><dd>云南 · 昆明</dd></div>
+            <div><dt>最近在做</dt><dd>Python 期末大作业：这个个人网站</dd></div>
+            <div><dt>联系方式</dt><dd><a href="contact.html">见「联系」页</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 首页 · 学习兴趣 ===== -->
+  <section class="sec" id="interest">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02</div>
+        <div>
+          <h2>我现在在学的三件事</h2>
+          <p>不是成绩单，是我这一学期真正花时间的地方。</p>
+        </div>
+      </div>
+
+      <div class="grid g-3">
+        <article class="card interest-card">
+          <div class="idx">A / 专业</div>
+          <h3>通信与信号</h3>
+          <p>
+            为什么基站在城市里那么密，到了山里就没了？为什么 5G 要用更高的频段？这些问题我现在答不全，
+            但每上一节专业基础课，能答的部分就多一点。这也是我还想继续往下学的原因。
+          </p>
+        </article>
+
+        <article class="card interest-card">
+          <div class="idx">B / 编程</div>
+          <h3>用代码解决重复的事</h3>
+          <p>
+            从 C 语言的指针、文件读写，到 Python 的列表、字典、函数，我喜欢那种“写几十行，把一件要做很多遍的事变自动”的感觉。
+            现在写得还很慢，但至少能自己把程序调通。
+          </p>
+        </article>
+
+        <article class="card interest-card">
+          <div class="idx">C / 基础</div>
+          <h3>英语与技术阅读</h3>
+          <p>
+            专业课教材、开发工具的报错信息大多是英文。读得慢是我目前最大的短板，正在每天读一小段英文文档补，
+            目标是下学期能不看翻译读技术说明。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 首页 · 作品入口 ===== -->
+  <section class="sec" id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03</div>
+        <div>
+          <h2>作品入口</h2>
+          <p>课内的实验也算作品——只要能说清任务、方法和自己做了什么。</p>
+        </div>
+      </div>
+
+      <div class="work-preview">
+        <div class="text">
+          <span class="tag tag-accent">代表作 · Python</span>
+          <h3>课程实验：三个能跑起来的小脚本</h3>
+          <p>
+            分支与循环（成绩等级判定）、函数与代码复用（频率换算波长）、组合数据类型（英文词频统计）。
+            每个都在我自己的电脑上实际运行过，运行结果和解释都放进了作品页。
+          </p>
+          <p style="margin-top:18px">
+            <a class="btn btn-ghost" href="projects.html">打开作品页 →</a>
+          </p>
+        </div>
+        <div class="media">
+          <img src="run-exp2.png" alt="成绩等级判定程序的运行结果：59、60、74、75、84、85、100、101 八个分数对应的等级输出" width="402" height="412" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 首页 · 页面之外 ===== -->
+  <section class="sec" id="life">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04</div>
+        <div>
+          <h2>页面之外的我</h2>
+          <p>学习之外，我大部分时间花在“出门走走”上。</p>
+        </div>
+      </div>
+
+      <div class="about-hk">
+        <div>
+          <p>
+            我喜欢出去玩：不一定非去景点，有时候就是坐公交到从没下过的一站，走两小时再回来。拍照是顺手的事，
+            手机里最多的不是人像，是路牌、天空和各种奇怪的楼。
+          </p>
+          <p>
+            下一个目的地已经定了：<strong>香港</strong>。想去看看维港夜景，坐一次天星小轮和叮叮车，
+            再去旺角吃鸡蛋仔。为此我最近在练习“看地图不迷路”和“控制预算”这两件同样重要的事。
+          </p>
+          <p>
+            <span class="tag">听歌</span>
+            <span class="tag">拍照</span>
+            <span class="tag">城市漫游</span>
+            <span class="tag">香港（下一站）</span>
+          </p>
+        </div>
+        <figure>
+          <img src="hongkong-hero.jpg" alt="香港维多利亚港夜景插画：两岸摩天楼群与海面上的天星小轮" width="1600" height="800" loading="lazy">
+          <figcaption class="cap">下一站 · 香港（插画示意，不是实拍照片）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-inner">
+      <div>
+        <div class="fname">宋会佳</div>
+        <p>昆明理工大学 · 信息工程与自动化学院 · 通信工程专业</p>
+      </div>
+      <nav class="foot-nav" aria-label="页脚导航">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">作品</a>
+        <a href="contact.html">联系</a>
+      </nav>
+    </div>
+    <p class="foot-note">© 2026 宋会佳 · 本站为《Python 程序设计》课程期末大作业，使用 HTML 与 CSS 手写完成 · 最后更新 2026 年 12 月。</p>
+  </div>
+</footer>
+
+</body>
+</html>
