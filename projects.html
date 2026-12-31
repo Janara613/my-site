@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>作品 · Python 课程实验｜宋会佳</title>
 <meta name="description" content="宋会佳的作品：个人网站、Python 课程实验（成绩等级判定、频率换算波长、英文词频统计）与 C 语言实验，附实际运行结果与说明。">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -96,11 +96,11 @@
 
       <div class="compare">
         <figure>
-          <img src="compare-photo.png" alt="首屏照片卡片前后对照：改之前照片卡片占满右侧整栏，约占页面宽度的四成；改之后卡片宽度限制在 300 像素，居中放在右栏内" width="1600" height="525" loading="lazy">
+          <img src="assets/img/compare-photo.png" alt="首屏照片卡片前后对照：改之前照片卡片占满右侧整栏，约占页面宽度的四成；改之后卡片宽度限制在 300 像素，居中放在右栏内" width="1600" height="525" loading="lazy">
           <figcaption class="cap"><b>一、照片卡片</b>　改之前：卡片跟着栅格走，把整条右栏都撑满，第一眼看到的几乎是一块空照片位，文字栏被挤窄。改之后：给 <code>.photo-card</code> 加上 <code>max-width: 300px</code> 并居中，把栅格比例从 1.08 : 0.92 调成 1.18 : 0.82，照片退成配角，文字回到主位；900 和 380 两个断点下分别是 260 像素和 220 像素。</figcaption>
         </figure>
         <figure>
-          <img src="compare-color.png" alt="整站底色前后对照：改之前的底色偏米黄，白色卡片显得发灰；改之后底色接近纯白，卡片与页面分层更轻" width="1600" height="438" loading="lazy">
+          <img src="assets/img/compare-color.png" alt="整站底色前后对照：改之前的底色偏米黄，白色卡片显得发灰；改之后底色接近纯白，卡片与页面分层更轻" width="1600" height="438" loading="lazy">
           <figcaption class="cap"><b>二、整站配色</b>　改之前：纸色偏米黄 <code>#f7f5f0</code>，白卡片压在上面像蒙了一层灰；分隔线 <code>#e3ded3</code> 偏黄，圆角 8 像素，阴影还是两层。改之后：纸色提到近白 <code>#fbfbf9</code>，分隔线换成暖灰 <code>#e9e7e2</code>，强调色压到 <code>#a5602f</code>、浅底 <code>#f6efe7</code>，圆角统一 10 像素、阴影只留一层，鼠标移上去只变描边不再整体上浮。改的都是 <code>:root</code> 里的变量，四页同时生效——这也是把样式抽成一份 <code>style.css</code> 的好处。</figcaption>
         </figure>
       </div>
@@ -142,7 +142,7 @@
         return "不及格"</code></pre>
           </div>
           <figure class="shot">
-            <img src="run-exp2.png" alt="成绩等级判定程序的运行结果：59 分不及格、60 分及格、74 分及格、75 分良好、84 分良好、85 分优秀、100 分优秀、101 分分数无效" width="402" height="412" loading="lazy">
+            <img src="assets/img/run-exp2.png" alt="成绩等级判定程序的运行结果：59 分不及格、60 分及格、74 分及格、75 分良好、84 分良好、85 分优秀、100 分优秀、101 分分数无效" width="402" height="412" loading="lazy">
             <figcaption class="cap">在本人电脑上运行 <code>python exp2_branch_loop.py</code> 的实际输出。</figcaption>
           </figure>
         </div>
@@ -173,7 +173,7 @@ for f in (100, 900, 2400, 5800):
     print(f"{f:&gt;6} MHz   --&gt;   波长 {wavelength(f):.4f} m")</code></pre>
           </div>
           <figure class="shot">
-            <img src="run-exp3.png" alt="频率换算波长程序的运行结果：100 MHz 对应 3.0000 米，900 MHz 对应 0.3333 米，2400 MHz 对应 0.1250 米，5800 MHz 对应 0.0517 米" width="444" height="276" loading="lazy">
+            <img src="assets/img/run-exp3.png" alt="频率换算波长程序的运行结果：100 MHz 对应 3.0000 米，900 MHz 对应 0.3333 米，2400 MHz 对应 0.1250 米，5800 MHz 对应 0.0517 米" width="444" height="276" loading="lazy">
             <figcaption class="cap">同一条公式、四次不同参数的调用结果。</figcaption>
           </figure>
         </div>
@@ -223,7 +223,7 @@ print("总词数：", len(words))
 print("不同单词数：", len(counter))</code></pre>
           </div>
           <figure class="shot">
-            <img src="run-exp4.png" alt="词频统计程序的运行结果：signal 出现 5 次、a 出现 4 次、system 和 we、and 各出现 2 次，总词数 31，不同单词数 21" width="390" height="446" loading="lazy">
+            <img src="assets/img/run-exp4.png" alt="词频统计程序的运行结果：signal 出现 5 次、a 出现 4 次、system 和 we、and 各出现 2 次，总词数 31，不同单词数 21" width="390" height="446" loading="lazy">
             <figcaption class="cap">统计结果：前 5 名 + 两组汇总数字。</figcaption>
           </figure>
         </div>
@@ -332,6 +332,6 @@ print("不同单词数：", len(counter))</code></pre>
   </div>
 </footer>
 
-<script src="wave.js" defer></script>
+<script src="assets/wave.js" defer></script>
 </body>
 </html>
